@@ -1,0 +1,13 @@
+# Add nodes to the root
+a one
+a two
+a three
+
+# Attempt to create a hard link to a non-existent node
+h four one/five three
+
+# Print the tree
+p
+
+# Run garbage collector
+g

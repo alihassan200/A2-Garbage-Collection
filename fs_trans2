@@ -1,0 +1,34 @@
+# Add nodes to the root
+a one
+a two
+a three
+
+# Add subdirectories
+a four one
+a five one
+a six one
+a seven two
+
+# Print the tree after adding nodes
+p
+
+# Remove a subdirectory (six from one)
+r six one
+
+# Print the tree after removal
+p
+
+# Add another subdirectory (eight to one/four)
+a eight one/four
+
+# Print the tree after adding a new node
+p
+
+# Remove a subdirectory (five from one)
+r five one
+
+# Print the tree after removal
+p
+
+# Run garbage collector
+g

@@ -1,0 +1,5 @@
+# Print the tree (should be empty)
+p
+
+# Run garbage collector on an empty tree
+g

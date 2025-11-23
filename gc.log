@@ -1,0 +1,24 @@
+Mark_and_sweep running
+Chunks freed this pass: 4
+Chunks still allocated: 1
+Mark_and_sweep running
+Chunks freed this pass: 3
+Chunks still allocated: 5
+Mark_and_sweep running
+Chunks freed this pass: 5
+Chunks still allocated: 0
+Mark_and_sweep running
+Chunks freed this pass: 4
+Chunks still allocated: 1
+Mark_and_sweep running
+Chunks freed this pass: 3
+Chunks still allocated: 5
+Mark_and_sweep running
+Chunks freed this pass: 5
+Chunks still allocated: 0
+Mark_and_sweep running
+Chunks freed this pass: 29
+Chunks still allocated: 13
+Mark_and_sweep running
+Chunks freed this pass: 13
+Chunks still allocated: 0

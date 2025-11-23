@@ -1,0 +1,54 @@
+1. List Test Case: Adding and Removing Nodes  // transactions in list_trans2
+--------------------------------------------
+Description:
+- This test case adds three nodes to an empty list and then removes one of them.
+- It verifies that the garbage collector correctly frees the memory of the removed node.
+- This is interesting because it tests the basic functionality of adding and removing nodes, as well as the garbage collector's ability to reclaim memory.
+
+2. List Test Case: Running Garbage Collector on an Empty List   // transactions in list_trans3
+------------------------------------------------------------
+Description:
+- This test case runs the garbage collector on an empty list.
+- It verifies that the garbage collector does not attempt to free any memory when no nodes are present.
+- This is interesting because it tests edge-case behavior when the list is empty.
+
+3. List Test Case: Adding Duplicate Nodes     // transctions in list_trans4
+-----------------------------------------
+Description:
+- This test case adds duplicate nodes to the list and then removes one of them.
+- It verifies that the garbage collector correctly handles duplicate values and only frees the memory of the removed node.
+- This is interesting because it tests the garbage collector's behavior in the presence of duplicate values.
+
+
+4. Test Case: Running Garbage Collector on an Empty Tree   // transactions in fs_trans4
+------------------------------------------------------------
+
+Description:
+- This test case runs the garbage collector on an empty tree.
+- It verifies that the garbage collector does not attempt to free any memory when no nodes are present.
+- This is interesting because it tests edge-case behavior when the tree is empty.
+
+
+5 Test Case: Adding and Removing Nodes (Combined)  // transactions in fs_trans2
+----------------------------------------------------
+
+Description:
+- This test case adds nodes, removes some nodes, and then adds new nodes.
+- It verifies that the garbage collector correctly frees memory for removed nodes and does not interfere with newly added nodes.
+- This is interesting because it tests the garbage collector's ability to handle dynamic changes to the tree.
+
+6. Test Case: Hard Link to a Non-Existent Node  // transactions in fs_trans3
+------------------------------------------------
+Description:
+- This test case attempts to create a hard link to a non-existent node.
+- It verifies that the program gracefully handles invalid hard link operations and does not crash.
+- This is interesting because it tests error-handling behavior in the garbage collector.
+
+7. Test Case: Removing a Non-Existent Node  // // transactions in fs_trans5
+----------------------------------------------
+
+Description:
+- This test case attempts to remove a non-existent node from the tree.
+- It verifies that the program gracefully handles invalid removal operations and does not crash.
+- This is interesting because it tests error-handling behavior in the garbage collector.
+
